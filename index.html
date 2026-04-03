@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Aligo Panel</title>
+    <style>
+        body { background-color: #1a1a1a; color: white; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; }
+        .panel { border: 2px solid #ff0000; padding: 20px; border-radius: 10px; text-align: center; box-shadow: 0 0 15px #ff0000; }
+        input { padding: 10px; border-radius: 5px; border: none; margin-bottom: 10px; }
+        button { background: #ff0000; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="panel">
+        <h1>ALIGO SYSTEM</h1>
+        <p>Sorgu için ID giriniz:</p>
+        <input type="text" placeholder="ID Giriniz...">
+        <br>
+        <button onclick="alert('Veritabanı bağlantısı bekleniyor...')">Sorgula</button>
+    </div>
+</body>
+</html>
